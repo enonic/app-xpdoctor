@@ -1,6 +1,6 @@
 [versions]
 asset = "2.1.0"
-jackson = "2.23.0"
+jackson = "2.23.1"
 junit = "4.13.2"
 thymeleaf = "3.1.0"
 
